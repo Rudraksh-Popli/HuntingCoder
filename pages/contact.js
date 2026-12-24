@@ -52,21 +52,22 @@ const Contact = () => {
                 <form onSubmit={handleSubmit} method='post'>
                     <div className={styles.mb3}>
                         <label htmlFor="name" className={styles.formlabel}>Enter Your Name</label>
-                        <input value={name} onChange={handleChange} type="text" className="form-control" id="name" name='name' />
+                        <input value={name} onChange={handleChange} type="text" className={styles.input} id="name" name='name' required />
                     </div>
                     <div className={styles.mb3}>
                         <label htmlFor="email" className={styles.formlabel}>Email address</label>
-                        <input value={email} onChange={handleChange} type="email" className="form-control" id="email" name='email' aria-describedby="emailHelp" />
+                        <input value={email} onChange={handleChange} type="email" className={styles.input} id="email" name='email' aria-describedby="emailHelp" required />
+                        <div id="emailHelp" className={styles.formText}>We'll never share your email with anyone else</div>
                     </div>
                     <div className={styles.mb3}>
                         <label htmlFor="phone" className={styles.formlabel}>Phone Number</label>
-                        <input value={phone} onChange={handleChange} type="phone" className="form-control" id="phone" name='phone' />
+                        <input value={phone} onChange={handleChange} type="phone" className={styles.input} id="phone" name='phone' required />
                     </div>
                     <div className={styles.mb3}>
                         <label htmlFor="desc" className={styles.formlabel}>Elaborate your concern</label>
-                        <textarea value={desc} onChange={handleChange} className="form-control" placeholder="Write your concern here" id="desc" name='desc'></textarea>
+                        <textarea value={desc} onChange={handleChange} className={styles.input} id="desc" name='desc' required></textarea>
                     </div>
-                    <button type="submit" className="btn btn-primary">Submit</button>
+                    <button type="submit" className={styles.btn}>Submit</button>
                 </form>
             </main>
         </div>

@@ -16,6 +16,9 @@ const Blog = (props) => {
                             </Link>
                             <br />
                             <p>{blog_item.metadesc.substr(0, 200)}...</p>
+                            <Link href={`blogpost/${blog_item.slug}`}>
+                                <button className={styles.btn}>Read More</button>
+                            </Link>
                         </div>
                     )
                 })}

@@ -13,3 +13,12 @@
 .container {
     padding: 0 10rem;
 }
+
+.btn {
+    margin-top: 25px;
+    padding: 5px 5px;
+    border-radius: 5px;
+    color: black;
+    background: white;
+    cursor: pointer;
+}

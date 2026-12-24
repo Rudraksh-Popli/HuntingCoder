@@ -149,6 +149,35 @@ a.secondary {
 }
 
 .myImg {
-    border-radius: 10px;
+    border-radius: 100px;
     margin: 10px;
+}
+
+.h2 {
+    font-size: 30px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.blogItem {
+    margin: 20px;
+}
+
+.blogItem p {
+    margin: 4px;
+}
+
+.blogItem h3 {
+    margin: 4px;
+    font-size: 23px;
+}
+
+.blogItem button {
+    margin: 4px;
+    padding: 5px 5px;
+    border-radius: 5px;
+    color: black;
+    background: white;
+    cursor: pointer;
 }
