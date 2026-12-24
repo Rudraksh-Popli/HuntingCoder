@@ -1,5 +1,6 @@
 .container {
-    padding: 0 10rem;
+    max-width: 45vw;
+    margin: auto;
 }
 
 .main {

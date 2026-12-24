@@ -16,7 +16,6 @@ const Contact = () => {
                 response.json();
             })
             .then((data) => {
-                console.log('Success:', data);
                 alert("Thanks for Contacting Us");
                 setName("");
                 setEmail("");
