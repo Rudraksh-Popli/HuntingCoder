@@ -56,7 +56,7 @@ const Contact = () => {
                     <div className={styles.mb3}>
                         <label htmlFor="email" className={styles.formlabel}>Email address</label>
                         <input value={email} onChange={handleChange} type="email" className={styles.input} id="email" name='email' aria-describedby="emailHelp" required />
-                        <div id="emailHelp" className={styles.formText}>We'll never share your email with anyone else</div>
+                        <div id="emailHelp" className={styles.formText}>We will never share your email with anyone else</div>
                     </div>
                     <div className={styles.mb3}>
                         <label htmlFor="phone" className={styles.formlabel}>Phone Number</label>
