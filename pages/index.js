@@ -30,8 +30,7 @@ export default function Home() {
                         <h1>
                             <span>&lt;Hunting Coder/&gt;</span>
                         </h1>
-                        <Image className={styles.myImg} alt="A Coder" src="/home_img.jpg" width={200} height={200} />
-                        {/* <img className={styles.myImg} src="/home_img.jpg" alt="A Coder" width={200} height={200} /> */}
+                        <img className={styles.myImg} src="../public/home_img.jpg" alt="A Coder" width={200} height={200} />
                         <p>
                             A Blog For The Hunting Coders By A Hunting Coder
                         </p>
