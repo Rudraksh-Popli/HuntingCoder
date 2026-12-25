@@ -1,7 +1,6 @@
 import Head from "next/head";
 import { Geist, Geist_Mono } from "next/font/google";
 import styles from "@/styles/Home.module.css";
-import myPic from "@/public/home_img.jpg"
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -31,7 +30,7 @@ export default function Home() {
                         <h1>
                             <span>&lt;Hunting Coder/&gt;</span>
                         </h1>
-                        <img className={styles.myImg} src={myPic} alt="A Coder" width={200} height={200} />
+                        <img className={styles.myImg} src="/HuntingCoder/home_img.jpg" alt="A Coder" width={200} height={200} />
                         <p>
                             A Blog For The Hunting Coders By A Hunting Coder
                         </p>
