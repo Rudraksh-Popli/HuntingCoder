@@ -23,7 +23,7 @@ const Contact = () => {
                 setDesc("");
             })
             .catch((error) => {
-                console.log("Error:", error);
+                console.error("Error:", error);
             });
     }
     const handleChange = (e) => {
@@ -47,7 +47,7 @@ const Contact = () => {
     return (
         <div className={styles.container}>
             <main className={styles.main}>
-                <h1 className={styles.mb3}>Contact Us</h1>
+                <h1 className={styles.mb2}>Contact Us</h1>
                 <form onSubmit={handleSubmit} method='post'>
                     <div className={styles.mb3}>
                         <label htmlFor="name" className={styles.formlabel}>Enter Your Name</label>

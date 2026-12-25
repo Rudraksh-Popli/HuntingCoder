@@ -23,3 +23,10 @@
     background: white;
     cursor: pointer;
 }
+
+@media only screen and (max-width: 600px) {
+    .container {
+        max-width: 90vw;
+        margin: auto;
+    }
+}
